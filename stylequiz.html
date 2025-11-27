@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Style Quiz</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- INTERNAL CSS -->
+  <style>
+    .quiz-container {
+      margin: 40px auto;
+      padding: 25px;
+      max-width: 600px;
+      text-align: center;
+    }
+
+    #options button {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 10px;
+      border: none;
+      background: #f7c6e0;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #options button:hover {
+      background: #ff9fd6;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      background: #ffb3da;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+    .btn:hover {
+      background: #ff94cd;
+    }
+  </style>
+</head>
+
+<body class="page-bg leopard-page">
+
+<!-- Navbar -->
+<nav class="navbar">
+  <h2>💄 Clueless Closet</h2>
+  <div class="navbar-nav">
+    <a href="index.html">Home</a>
+    <a href="closet.html">Closet</a>
+    <a href="generator.html">Generator</a>
+    <a href="saved.html">Saved Outfits</a>
+    <a href="stylequiz.html">Style Quiz</a>
+    <a href="winter-trends.html">Trends</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- Main content -->
+<main>
+  <div class="quiz-container glass-box">
+    <div id="quizStart">
+      <h1>Find Your Style ✨</h1>
+      <p>Take this quick quiz to discover your true fashion vibe!</p>
+      <button class="btn" id="startQuizBtn">Start Quiz</button>
+    </div>
+
+    <div id="quizQuestions" style="display:none;">
+      <h2 id="questionText"></h2>
+      <div id="options"></div>
+    </div>
+
+    <div id="quizResult" style="display:none;">
+      <h1>Your Style Is...</h1>
+      <h2 id="resultStyle"></h2>
+      <p id="resultDescription"></p>
+      <button class="btn" onclick="location.reload()">Retake Quiz</button>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="cute-footer">
+  <div class="footer-content">
+    <div class="footer-column">
+      <p>💖 Want help understanding your style? Try the <a href="stylequiz.html">Style Quiz</a>!</p>
+      <p>❄️ Unsure what’s trending right now? Check out the <a href="winter-trends.html">Trends</a> page!</p>
+      <p>👗 Didn’t save an outfit? View them in <a href="saved.html">Saved Outfits</a>.</p>
+    </div>
+
+    <div class="footer-sparkles">💖✨💫💖✨💫</div>
+
+    <div class="footer-column">
+      <p>👜 Need outfit inspo? Use the <a href="generator.html">Outfit Generator</a>!</p>
+      <p>💌 Have questions or want to suggest features? Visit <a href="contact.html">Contact</a>.</p>
+      <p>✨ Interested in our story? Read about it in <a href="about.html">About</a>!</p>
+    </div>
+  </div>
+
+  <p class="footer-tagline">✨ Stay cute, stay warm, stay Clueless. ✨</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+

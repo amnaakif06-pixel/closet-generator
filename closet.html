@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Clueless Closet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-bg leopard-page">
+
+<nav class="navbar">
+  <h2>💄 Clueless Closet</h2>
+  <div class="navbar-nav">
+    <a href="index.html">Home</a>
+    <a href="closet.html">Closet</a>
+    <a href="generator.html">Generator</a>
+    <a href="saved.html">Saved Outfits</a>
+    <a href="stylequiz.html">Style Quiz</a>
+    <a href="winter-trends.html">Trends</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+
+  <div class="container glass-box">
+    <h1>Your Closet</h1>
+    <p class="lead">Upload and manage your clothes below.</p>
+
+   <input type="file" id="fileInput" multiple>
+<select id="categorySelect">
+  <option value="top">Top</option>
+  <option value="bottom">Bottom</option>
+  <option value="shoes">Shoes</option>
+  <option value="accessory">Accessory</option>
+</select>
+
+<!-- Button row -->
+<div class="center-row" style="margin-top: 12px;">
+  <button class="btn" id="addBtn">Add to Closet</button>
+  <button class="btn" id="clearBtn">Clear All</button>
+</div>
+
+<p id="closetMsg"></p>
+
+
+    <div id="closetGallery" class="gallery"></div>
+  </div>
+
+  <script src="script.js"></script>
+<footer class="cute-footer">
+  <div class="footer-content">
+    <div class="footer-column">
+      <p>💖 Want help understanding your style? Try the <a href="stylequiz.html">Style Quiz</a>!</p>
+      <p>❄️ Unsure what’s trending right now? Check out the <a href="winter-trends.html">Trends</a> page!</p>
+      <p>👗 Didn’t save an outfit? View them in <a href="saved.html">Saved Outfits</a>.</p>
+    </div>
+
+    <!-- Sparkles/Hearts in the center between columns -->
+    <div class="footer-sparkles">💖✨💫💖✨💫</div>
+
+    <div class="footer-column">
+      <p>👜 Need outfit inspo? Use the <a href="generator.html">Outfit Generator</a>!</p>
+      <p>💌 Have questions or want to suggest features? Visit <a href="contact.html">Contact</a>.</p>
+      <p>✨ Interested in our story? Read about it in <a href="about.html">About</a>!</p>
+    </div>
+  </div>
+
+  <p class="footer-tagline">✨ Stay cute, stay warm, stay Clueless. ✨</p>
+</footer>
+
+
+</body>
+</html>
